@@ -1,6 +1,6 @@
 # Mateus Calixto
 
-Desenvolvedor Web focado em criar soluções eficientes, modernas e acessíveis.
+Desenvolvedor focado em criar soluções eficientes, modernas, acessíveis e open-source.
 
 ---
 
