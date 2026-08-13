@@ -1,30 +1,30 @@
-# Olá, eu sou o Mateus Calixto 👋
+# Mateus Calixto
 
 Desenvolvedor Web focado em criar soluções eficientes, modernas e acessíveis.
 
 ---
 
-### 🚀 Sobre mim
+### Sobre mim
 
-- 🔭 Atualmente trabalhando em projetos de desenvolvimento web e automação.
-- 🌱 Aprendendo e aprimorando conhecimentos em **Python**, **JavaScript** e ecossistema Linux.
-- 💼 Confira meu portfólio: [mateuscalixto.com.br](https://mateuscalixto.com.br)
-- 📫 Como me encontrar: **contato@mateuscalixto.com.br**
-
----
-
-### 🛠️ Tecnologias e Ferramentas
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+* **Atuação:** Projetos de desenvolvimento web e automação.
+* **Foco:** Python, JavaScript e ecossistema Linux.
+* **Portfólio:** [mateuscalixto.com.br](https://mateuscalixto.com.br)
+* **Contato:** contato@mateuscalixto.com.br
 
 ---
 
-### 📊 Estatísticas do GitHub
+### Tecnologias e Ferramentas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### Estatísticas
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ogoncas&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Estatísticas do GitHub" height="150" />
